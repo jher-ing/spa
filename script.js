@@ -18,7 +18,7 @@
    Cambia los datos de esta sección para personalizar el número
    de WhatsApp y el mensaje de reserva predeterminado.
    ============================================================ */
-const WHATSAPP_NUMBER = '573001234567'; // Escribe el número con código de país, sin espacios ni caracteres
+const WHATSAPP_NUMBER = '573207741284'; // Escribe el número con código de país, sin espacios ni caracteres
 const WHATSAPP_MESSAGE = '¡Hola! Me gustaría agendar una cita para consentirme 💅✨'; // Mensaje inicial por defecto
 
 /* Inicialización cuando toda la página y elementos DOM están listos */
@@ -144,7 +144,7 @@ function initServicesModal() {
 
     // Eventos
     openBtn.addEventListener('click', openModal);
-    
+
     if (closeBtn) {
         closeBtn.addEventListener('click', closeModal);
     }
@@ -211,7 +211,7 @@ function initSmoothScroll() {
     const scrollLinks = document.querySelectorAll('a[href^="#"]');
 
     scrollLinks.forEach(link => {
-        link.addEventListener('click', function(e) {
+        link.addEventListener('click', function (e) {
             const targetId = this.getAttribute('href');
             if (targetId === '#') return;
 
